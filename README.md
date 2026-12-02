@@ -62,6 +62,8 @@ This runs the complete leakage-controlled split, Yeo–Johnson preprocessing, gr
 
 ## Citation
 
-If you reference this methodology, please cite:
+## Reference
 
-> Kianipour R, Akbarpour S, Sedaghat M. *Non-laboratory machine-learning models for diabetes, prediabetes, and dysglycemia screening in Iranian adults: a nationwide cross-sectional study (STEPS 2021).* M.D. Thesis, Tehran University of Medical Sciences (Manuscript in preparation).
+This repository accompanies my M.D. thesis at Tehran University of Medical Sciences (a peer-reviewed manuscript based on this work is currently in preparation):
+
+> Kianipour R. *Designing a diagnostic model for diabetes and prediabetes using machine learning and data from the 2021 Non-Communicable Diseases Risk Factors Survey (STEPS).* M.D. Thesis, School of Medicine, Tehran University of Medical Sciences (Expected defense: January 2027). Supervised by Dr. Mojtaba Sedaghat and Dr. Samaneh Akbarpour.
